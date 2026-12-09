@@ -1,9 +1,8 @@
-
-# 🚧 Under Development 🚧
-
 # Euskoplan API
 
 A REST API backend built in Laravel for the [Euskoplan Client](https://github.com/asier-ortiz/euskoplan-client) project.
+
+Final project of my Higher Vocational Diploma in Web Application Development (DAW), completed in 2023 and extended in 2024.
 
 It allows users to create and manage tourism plans using various catalogs from [Open Data Euskadi](https://opendata.euskadi.eus/inicio/) and generate personalized itineraries.
 
@@ -11,7 +10,11 @@ Users can either manually create their own itineraries or automatically generate
 
 The information is sourced from XML files, which are parsed and automatically updated in the database every Monday between 00:00 and 06:00 (Europe/Madrid) using a Cron job. Additionally, you can manually trigger a database update if necessary.
 
-The API also integrates with Mapbox for route calculation and manages authentication and authorization with [Laravel Sanctum](https://laravel.com/docs/10.x/sanctum) and [Laravel Gates](https://laravel.com/docs/10.x/authorization#gates).
+The API also integrates with Mapbox for route calculation and manages authentication and authorization with [Laravel Sanctum](https://laravel.com/docs/9.x/sanctum) and [Laravel Gates](https://laravel.com/docs/9.x/authorization#gates).
+
+## Tech Stack
+
+Laravel 9 · PHP 8 · MySQL · Redis · Laravel Sanctum · Docker Compose · OpenAI API · Mapbox Directions API
 
 # Instructions
 
@@ -217,4 +220,4 @@ docker compose exec php php artisan collections:cron
 
 ## Screenshots
 
-<img src="screenshots/screenshot-1.png" width="300">
+<img src="screenshots/screenshot-1.png" alt="Postman collection of the API endpoints" width="300">
