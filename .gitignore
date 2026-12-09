@@ -16,3 +16,5 @@ yarn-error.log
 /.vscode
 
 /docker-compose/php/conf.d
+
+.DS_Store
